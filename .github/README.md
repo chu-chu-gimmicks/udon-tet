@@ -1,2 +1,2 @@
 # UDON TET
-https://booth.pm/ja/items/6419381
+https://chu-chu-gimmicks.booth.pm/items/6419381
